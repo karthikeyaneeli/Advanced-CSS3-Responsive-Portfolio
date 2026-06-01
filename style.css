@@ -1,0 +1,102 @@
+:root{
+    --bg:white;
+    --text:black;
+    --card:#f4f4f4;
+}
+
+.dark{
+    --bg:#121212;
+    --text:white;
+    --card:#1f1f1f;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Arial,sans-serif;
+}
+
+/* FLEXBOX */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:#2563eb;
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.about,
+.skills,
+.projects,
+.contact{
+    padding:40px 20px;
+}
+
+/* CSS GRID */
+.skill-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:var(--card);
+    padding:20px;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+/* MOBILE FIRST */
+
+@media(min-width:768px){
+
+.hero h2{
+    font-size:3rem;
+}
+
+}
